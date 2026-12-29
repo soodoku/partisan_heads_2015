@@ -14,7 +14,7 @@ A best guess about one random person has a right answer: the category most commo
 
 The guesses are scored against weighted 2012 population shares from the Cooperative Congressional Election Study, with class taken from the General Social Survey. The GSS serves as a second, independently coded benchmark for every attribute.
 
-Each category's *likelihood ratio* is its share in the target's party divided by its share in the other party. For example, being Black is 21 times as common among Democrats as among Republicans. The comparisons are:
+Each category's *likelihood ratio* is its share in the target's party divided by its share in the other party. For example, among White, Black, and Asian respondents in the CCES, being Black is 21 times as common among Democrats as among Republicans. The comparisons are:
 
 - how often guesses name the most common category;
 - how often opposing partisans and co-partisans choose the most distinctive category where it is not the most common one;
@@ -26,12 +26,12 @@ Each category's *likelihood ratio* is its share in the target's party divided by
 
 ![Guesses about a randomly drawn Democrat and Republican against 2012 population shares](figs/guesses_vs_truth.png)
 
-- **Opposing partisans lean toward what is distinctive.** In the cells where the most distinctive category is not the most common one, they choose it 9.2 percentage points more often than co-partisans do (95% CI 4.6 to 13.8). The gap is 11.0 points after adjusting for respondent party, and 5.0 points (1.1 to 8.8) with GSS benchmarks throughout. For example, 36% of Democrats guessed the Republican was rich, against 14% of Republicans and a GSS upper-class share of 6.5%.
+- **Opposing partisans lean toward what is distinctive.** Across nine equally weighted cells (seven for the Democrat and two for the Republican) where the most distinctive category is not the most common one, they choose it 9.2 percentage points more often than co-partisans do (95% CI 4.6 to 13.8). The gap is 11.0 points after adjusting for respondent party, and 5.0 points (1.1 to 8.8) with GSS benchmarks throughout. For example, 36% of Democrats guessed the Republican was rich, against 14% of Republicans and a GSS upper-class share of 6.5%.
 - **Both sides share some distortions.** They picture the Republican as a man and the Democrat as young and nonreligious.
-- **Race is the exception.** Both sides under-guess that the Democrat is Black: 18% and 25%, against 29% in the CCES. The conditional logit's weight on distinctiveness depends heavily on this one attribute.
+- **Race is the exception.** Both sides under-guess that the Democrat is Black: 18% and 25%, against 29% among White, Black, and Asian Democrats in the CCES. The conditional logit's weight on distinctiveness depends heavily on this one attribute.
 - **Accuracy is low.** Guesses are about as accurate as guessing in proportion to the true shares, and well below always naming the most common category.
-- **Order made no difference** to the number of distinctive guesses. The one item that differed by order is the union question for the Democrat, which in one block displayed the wrong respondent number.
-- **Stereotypes and perceived extremity are weakly linked.** Each additional distinctive guess about the other party goes with placing it 0.05 points further from the center of a 7-point scale. The extremity of the leaders respondents recall does not predict it.
+- **Order made no detectable difference** to the number of distinctive guesses. The one item that differed by order is the union question for the Democrat, which in one block displayed the wrong respondent number.
+- **Stereotypes and perceived extremity are weakly linked.** Each additional distinctive guess about the other party goes with placing it 0.05 points further from the center of a 7-point scale. The estimate for the extremity of the leaders respondents recall is negative, with an interval that includes zero.
 
 The manuscript generates all of these numbers from `tabs/macros.tex`.
 
